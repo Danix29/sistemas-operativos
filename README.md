@@ -6,7 +6,8 @@
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![POSIX](https://img.shields.io/badge/POSIX-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![UAH](https://img.shields.io/badge/UAH-GII-085041?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Active-1D9E75?style=for-the-badge)
+[![CI](https://github.com/Danix29/sistemas-operativos/actions/workflows/ci.yml/badge.svg)](https://github.com/Danix29/sistemas-operativos/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
 </div>
 

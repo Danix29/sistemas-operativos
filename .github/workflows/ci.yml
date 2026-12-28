@@ -1,0 +1,17 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile practica2-minishell
+        run: make -C practica2-minishell
+      - name: Compile practica3-hilos
+        run: make -C practica3-hilos

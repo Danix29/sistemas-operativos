@@ -1,0 +1,9 @@
+# Compiled binaries and object files
+*.o
+*.a
+*.out
+practica2-minishell/minishell
+practica3-hilos/simula_car
+.DS_Store
+.vscode/
+.idea/
