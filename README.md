@@ -45,6 +45,14 @@ Study of operating system internals with a focus on **process and thread managem
 
 ---
 
+## Experimental extension
+
+[`lab-pqc-constant-time/`](./lab-pqc-constant-time/) is not coursework: a self-contained C11 lab on constant-time
+ML-KEM kernels, a `dudect`-style timing harness and a POSIX threads benchmark, linked to
+[pqc-notes](https://github.com/Danix29/pqc-notes).
+
+---
+
 ## Repository structure
 
 ```

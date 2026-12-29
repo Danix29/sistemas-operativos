@@ -15,3 +15,15 @@ jobs:
         run: make -C practica2-minishell
       - name: Compile practica3-hilos
         run: make -C practica3-hilos
+
+  lab-pqc-constant-time:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and test (gcc)
+        run: make -C lab-pqc-constant-time all test
+      - name: Build and test (clang)
+        run: make -C lab-pqc-constant-time CC=clang clean all test
+      # Informative only: timing on shared runners is noisy, verdicts never fail the job.
+      - name: Timing harness demo
+        run: make -C lab-pqc-constant-time clean demo
