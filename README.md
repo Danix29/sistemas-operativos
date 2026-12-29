@@ -6,7 +6,7 @@
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![POSIX](https://img.shields.io/badge/POSIX-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![UAH](https://img.shields.io/badge/UAH-GII-085041?style=for-the-badge)
-[![CI](https://github.com/Danix29/sistemas-operativos/actions/workflows/ci.yml/badge.svg)](https://github.com/Danix29/sistemas-operativos/actions/workflows/ci.yml)
+[![CI](https://img.shields.io/github/actions/workflow/status/Danix29/sistemas-operativos/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI)](https://github.com/Danix29/sistemas-operativos/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
 </div>
@@ -61,6 +61,25 @@ sistemas-operativos/
 └── practica3-hilos/
     ├── simula_car.c             # Race simulation with POSIX threads
     └── Makefile                 # gcc -Wall -g -pthread
+```
+
+---
+
+
+## Architecture overview
+
+```mermaid
+flowchart TB
+    subgraph P2["practica2-minishell"]
+        IN["entrada_minishell"] --> PAR["parser"]
+        PAR --> INT["internas (cd/exit)"]
+        PAR --> EXE["ejecutar (fork/exec/pipes)"]
+        EXE --> RED["redirecciones (dup2)"]
+    end
+    subgraph P3["practica3-hilos"]
+        TH["N Runner Threads<br/>(rand_r per thread)"] --> MTX["pthread_mutex_t"]
+        MTX --> CL["Shared Classification Array"]
+    end
 ```
 
 ---
