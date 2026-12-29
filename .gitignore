@@ -7,3 +7,6 @@ practica3-hilos/simula_car
 .DS_Store
 .vscode/
 .idea/
+
+# Lab build output
+lab-pqc-constant-time/build/
